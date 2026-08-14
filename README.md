@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Temrjan&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=20" alt="header" />
+<img width="100%" src="assets/header.svg" alt="Temrjan — AI Engineer & Full-Stack Developer" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=2DD4BF&center=true&vCenter=true&width=720&lines=Rust+systems%3A+Ethereum+internals%2C+LLM+tooling%2C+cryptography;Fintech+%26+blockchain%3A+trading+platforms%2C+EVM+integrations;AI+products%3A+RAG+%C2%B7+agents+%C2%B7+Telegram+Mini+Apps" alt="Typing SVG" /></a>
 
@@ -33,7 +33,7 @@ My main language is **Rust** — from Ethereum execution-client extensions (Reth
 ### GitHub
 
 <p align="center">
-  <img height="165" src="https://awesome-github-stats.azurewebsites.net/user-stats/temrjan?theme=tokyonight&cardType=github&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=temrjan&theme=tokyonight" alt="Top languages by commit" />
   <img height="165" src="https://streak-stats.demolab.com?user=temrjan&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
@@ -90,4 +90,4 @@ Pull requests to third-party projects across **Python · TypeScript · Rust** �
 
 </details>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer" />
+<img width="100%" src="assets/footer.svg" alt="" />
