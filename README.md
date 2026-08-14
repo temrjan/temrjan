@@ -42,17 +42,20 @@ My main language is **Rust** — from Ethereum execution-client extensions (Reth
 **[OltinPay](https://github.com/temrjan/OltinPay)** — Gold-backed fintech platform. Tokenized gold trading, real-time orderbook, market-maker bots, payment processing.
 `TypeScript` `React` `Express` `PostgreSQL` · [oltinchain.com](https://oltinchain.com)
 
-**[znai-cloud](https://znai.cloud)** — Multi-tenant SaaS for AI Telegram bots with RAG knowledge base. Upload docs → get a Telegram bot that answers from your data. Auth, quota, analytics, CI/CD.
-`Python` `FastAPI` `React` `Qdrant` `PostgreSQL` `Redis` · [znai.cloud](https://znai.cloud)
-
-**[miniapp-biotact](https://t.me/BiotactBot)** — Production Telegram Mini App for health supplements. E-commerce with payments, CRM, admin panel, referral system, AI consultant via RAG.
-`Python` `FastAPI` `React` `aiogram`
-
-**[braintrain](https://github.com/temrjan/braintrain)** — MCP Memory Server for Claude Code. Persistent context layer for AI coding agents: session state, decision log, structured recall.
-`TypeScript` `MCP` `Node.js`
-
 **[hexforge](https://github.com/temrjan/hexforge)** — Vanity Ethereum address generator with a native Linux GUI. BIP-39 mnemonics, keys from the OS CSPRNG, secrets zeroized in memory, offline-first by design.
 `Rust`
+
+**[aqllify](https://github.com/temrjan/aqllify)** — AI tutor for learning Uzbek, in production. Telegram bot + Mini App: AI-graded answers that tolerate typos and transliteration, SM-2 spaced repetition, gamified progression.
+`Python` `TypeScript` `React` `aiogram` · [aqllify.com](https://aqllify.com)
+
+**[dorify-v2](https://github.com/temrjan/dorify-v2)** — Multi-tenant pharmacy marketplace (Telegram Mini App). NestJS 11 with DDD and hexagonal architecture, per-tenant payment credentials, Prisma + PostgreSQL.
+`TypeScript` `NestJS` `DDD` `Prisma` `React`
+
+**[devops-agent](https://github.com/temrjan/devops-agent)** — DevOps Telegram agent that manages servers over SSH through Claude. Agentic loop with permission levels and dangerous-command guards, multi-server, incident history in SQLite.
+`Python` `Claude` `aiogram` `SSH`
+
+**[biotact-mcp](https://github.com/temrjan/biotact-mcp)** — MCP server exposing a production knowledge base to Claude Code and Claude Desktop: vector search, collection stats, full transcripts.
+`Python` `MCP` `Qdrant`
 
 ### Open-Source Contributions
 
