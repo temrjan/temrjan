@@ -26,9 +26,9 @@ My main language is **Rust** — from Ethereum execution-client extensions (Reth
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,py,fastapi,ts,react,tauri,postgres,redis,docker&perline=5" alt="tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=rust,solidity,py,fastapi,ts,react,tauri,postgres,redis,docker&perline=5" alt="tech stack icons" />
 </p>
-<p align="center"><sub>Rust · Python · FastAPI · TypeScript · React · Tauri · PostgreSQL · Redis · Docker · OpenAI · Qdrant · aiogram</sub></p>
+<p align="center"><sub>Rust · Solidity · Python · FastAPI · TypeScript · React · Tauri · PostgreSQL · Redis · Docker · OpenAI · Qdrant · aiogram</sub></p>
 
 ### GitHub
 
