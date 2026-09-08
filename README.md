@@ -39,8 +39,8 @@ My main language is **Rust** — from Ethereum execution-client extensions (Reth
 
 ### Featured Projects
 
-**[OltinPay](https://github.com/temrjan/OltinPay)** — Gold-backed fintech platform. Tokenized gold trading, real-time orderbook, market-maker bots, payment processing.
-`TypeScript` `React` `Express` `PostgreSQL`
+**[OltinPay](https://github.com/temrjan/OltinPay)** — Tokenised asset-indexed obligations infrastructure for financial institutions. On-chain coverage ceiling enforcement, non-custodial wallet, Telegram Mini App with exchange and staking. Verified contracts on zkSync Era testnet — [oltinpay.com](https://oltinpay.com)
+`TypeScript` `React` `Solidity` `PostgreSQL` · [@Oltin_Paybot](https://t.me/Oltin_Paybot)
 
 **[hexforge](https://github.com/temrjan/hexforge)** — Vanity Ethereum address generator with a native Linux GUI. BIP-39 mnemonics, keys from the OS CSPRNG, secrets zeroized in memory, offline-first by design.
 `Rust`
