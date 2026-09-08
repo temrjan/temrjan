@@ -40,7 +40,7 @@ My main language is **Rust** — from Ethereum execution-client extensions (Reth
 ### Featured Projects
 
 **[OltinPay](https://github.com/temrjan/OltinPay)** — Gold-backed fintech platform. Tokenized gold trading, real-time orderbook, market-maker bots, payment processing.
-`TypeScript` `React` `Express` `PostgreSQL` · [oltinchain.com](https://oltinchain.com)
+`TypeScript` `React` `Express` `PostgreSQL`
 
 **[hexforge](https://github.com/temrjan/hexforge)** — Vanity Ethereum address generator with a native Linux GUI. BIP-39 mnemonics, keys from the OS CSPRNG, secrets zeroized in memory, offline-first by design.
 `Rust`
@@ -59,7 +59,7 @@ My main language is **Rust** — from Ethereum execution-client extensions (Reth
 
 ### Open-Source Contributions
 
-Pull requests to third-party projects across **Python · TypeScript · Rust** — including Sber's **GigaChat** stack (`ai-forever`), NVIDIA, Paradigm (Reth), NestJS, aiogram, Litestar and marimo. Status is live and verifiable on each PR.
+Pull requests to third-party projects across **Python · TypeScript · Rust** — including Sber's **GigaChat** stack (`ai-forever`), NVIDIA, Paradigm (Reth), NestJS, aiogram and Litestar. Status is live and verifiable on each PR.
 
 **Merged**
 
@@ -71,20 +71,20 @@ Pull requests to third-party projects across **Python · TypeScript · Rust** �
 | **[ai-forever/giga_agent](https://github.com/ai-forever/giga_agent)** | [#67](https://github.com/ai-forever/giga_agent/pull/67) | **Sber · GigaChat** — fix: close AsyncClient in image generators to prevent resource leaks |
 | **[ai-forever/giga_agent](https://github.com/ai-forever/giga_agent)** | [#71](https://github.com/ai-forever/giga_agent/pull/71) | **Sber · GigaChat** — fix(ui): replace hardcoded E2B placeholder with generic text |
 | **[ai-forever/giga_agent](https://github.com/ai-forever/giga_agent)** | [#72](https://github.com/ai-forever/giga_agent/pull/72) | **Sber · GigaChat** — fix: handle empty message on function-call cancellation |
+| **[ai-forever/giga_agent](https://github.com/ai-forever/giga_agent)** | [#99](https://github.com/ai-forever/giga_agent/pull/99) | **Sber · GigaChat** — feat(ui): plus button |
 | **[aiogram/aiogram](https://github.com/aiogram/aiogram)** | [#1790](https://github.com/aiogram/aiogram/pull/1790) | fix: `CommandStart(deep_link=False)` now rejects deep-link arguments |
 | **[s3rius/FastAPI-template](https://github.com/s3rius/FastAPI-template)** | [#246](https://github.com/s3rius/FastAPI-template/pull/246) | fix: migrate template CI to uv + ruff (from poetry + black) |
 | **[NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw)** | [#777](https://github.com/NVIDIA/NemoClaw/pull/777) | fix(onboard): pre-select suggested policy presets in visual display |
 | **[remotion-dev/github-unwrapped](https://github.com/remotion-dev/github-unwrapped)** | [#231](https://github.com/remotion-dev/github-unwrapped/pull/231) | fix: remove duplicate weekdays in productivity wheel |
 
 <details>
-<summary><b>Open — in review (9)</b></summary>
+<summary><b>Open — in review (8)</b></summary>
 
 | Project | PR | What |
 |---|---|---|
 | **[paradigmxyz/reth-exex-examples](https://github.com/paradigmxyz/reth-exex-examples)** | [#59](https://github.com/paradigmxyz/reth-exex-examples/pull/59) · [#60](https://github.com/paradigmxyz/reth-exex-examples/pull/60) | feat: persist progress and resume ExEx via `set_with_head` (Rust · Reth) |
 | **[yandex-cloud/yandex-ai-studio-sdk](https://github.com/yandex-cloud/yandex-ai-studio-sdk)** | [#208](https://github.com/yandex-cloud/yandex-ai-studio-sdk/pull/208) | feat(langchain): migrate ChatYandexGPT to the Chat API |
 | **[litestar-org/litestar](https://github.com/litestar-org/litestar)** | [#4652](https://github.com/litestar-org/litestar/pull/4652) | fix: preserve `Meta()` constraints on optional msgspec Struct fields |
-| **[marimo-team/marimo](https://github.com/marimo-team/marimo)** | [#8911](https://github.com/marimo-team/marimo/pull/8911) | fix(ai): buffer streaming preamble text before code fence appears |
 | **[ai-forever/gigachat](https://github.com/ai-forever/gigachat)** | [#99](https://github.com/ai-forever/gigachat/pull/99) | **Sber · GigaChat** — docs: clarify context-variable semantics + header mapping |
 | **[ai-forever/augmentex](https://github.com/ai-forever/augmentex)** | [#21](https://github.com/ai-forever/augmentex/pull/21) | **Sber** — fix: guard against empty regex matches in WordAug |
 | **[gravity-ui/markdown-editor](https://github.com/gravity-ui/markdown-editor)** | [#1028](https://github.com/gravity-ui/markdown-editor/pull/1028) | fix(Link): show link popup for single-character selections |
