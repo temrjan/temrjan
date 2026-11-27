@@ -39,23 +39,29 @@ My main language is **Rust** — from Ethereum execution-client extensions (Reth
 
 ### Featured Projects
 
+**[panzir](https://github.com/temrjan/panzir)** — Linux encrypted-vault desktop app managing LUKS2 containers via `udisks2` over D-Bus without custom privileged daemon code, with deterministic OpenSSH key-binding and auto-lock.
+`Rust` `Linux` `D-Bus` `LUKS2`
+
+**[Rustok](https://github.com/rustok-org)** — Self-custody Ethereum wallet for AI agents with capability gating (`read` / `preview` / `execute`), EVM transaction simulation, and MCP tools (published under my second GitHub account `rzargina` at [rustok-org](https://github.com/rustok-org); v1 engine in [temrjan/rustok](https://github.com/temrjan/rustok)) — [rustokwallet.com](https://rustokwallet.com)
+`Rust` `TypeScript` `MCP` `EVM`
+
+**[hyperdesk](https://github.com/temrjan/hyperdesk)** — Hardened Rust adaptation of `bahmgit/hlcli`: local-IPC Hyperliquid daemon (`hld`) with journaled execution, VWAP reconciliation, and deterministic `hl --json` CLI for AI agents.
+`Rust` `Hyperliquid` `IPC`
+
 **[OltinPay](https://github.com/temrjan/OltinPay)** — Tokenised asset-indexed obligations infrastructure for financial institutions. On-chain coverage ceiling enforcement, non-custodial wallet, Telegram Mini App with exchange and staking. Verified contracts on zkSync Era testnet — [oltinpay.com](https://oltinpay.com)
 `TypeScript` `React` `Solidity` `PostgreSQL` · [@Oltin_Paybot](https://t.me/Oltin_Paybot)
+
+**[workloom](https://github.com/temrjan/workloom)** — Modular enterprise AI & knowledge operations platform: multi-department Qdrant RAG over documents and audio, conversational order intake, HR DOCX workflows, and React admin console.
+`Python` `FastAPI` `Qdrant` `PostgreSQL` `React`
+
+**[dorify](https://github.com/temrjan/dorify)** — Multi-tenant pharmacy marketplace (Telegram Mini App). NestJS 11 with DDD and hexagonal architecture, per-tenant payment credentials, Prisma + PostgreSQL (`BSL-1.1` source-available).
+`TypeScript` `NestJS` `DDD` `Prisma` `React`
 
 **[hexforge](https://github.com/temrjan/hexforge)** — Vanity Ethereum address generator with a native Linux GUI. BIP-39 mnemonics, keys from the OS CSPRNG, secrets zeroized in memory, offline-first by design.
 `Rust`
 
 **[aqllify](https://github.com/temrjan/aqllify)** — AI tutor for learning Uzbek, in production. Telegram bot + Mini App: AI-graded answers that tolerate typos and transliteration, SM-2 spaced repetition, gamified progression.
 `Python` `TypeScript` `React` `aiogram` · [aqllify.com](https://aqllify.com)
-
-**[dorify-v2](https://github.com/temrjan/dorify-v2)** — Multi-tenant pharmacy marketplace (Telegram Mini App). NestJS 11 with DDD and hexagonal architecture, per-tenant payment credentials, Prisma + PostgreSQL.
-`TypeScript` `NestJS` `DDD` `Prisma` `React`
-
-**[devops-agent](https://github.com/temrjan/devops-agent)** — DevOps Telegram agent that manages servers over SSH through Claude. Agentic loop with permission levels and dangerous-command guards, multi-server, incident history in SQLite.
-`Python` `Claude` `aiogram` `SSH`
-
-**[biotact-mcp](https://github.com/temrjan/biotact-mcp)** — MCP server exposing a production knowledge base to Claude Code and Claude Desktop: vector search, collection stats, full transcripts.
-`Python` `MCP` `Qdrant`
 
 ### Open-Source Contributions
 
@@ -71,7 +77,6 @@ Pull requests to third-party projects across **Python · TypeScript · Rust** �
 | **[ai-forever/giga_agent](https://github.com/ai-forever/giga_agent)** | [#67](https://github.com/ai-forever/giga_agent/pull/67) | **Sber · GigaChat** — fix: close AsyncClient in image generators to prevent resource leaks |
 | **[ai-forever/giga_agent](https://github.com/ai-forever/giga_agent)** | [#71](https://github.com/ai-forever/giga_agent/pull/71) | **Sber · GigaChat** — fix(ui): replace hardcoded E2B placeholder with generic text |
 | **[ai-forever/giga_agent](https://github.com/ai-forever/giga_agent)** | [#72](https://github.com/ai-forever/giga_agent/pull/72) | **Sber · GigaChat** — fix: handle empty message on function-call cancellation |
-| **[ai-forever/giga_agent](https://github.com/ai-forever/giga_agent)** | [#99](https://github.com/ai-forever/giga_agent/pull/99) | **Sber · GigaChat** — feat(ui): plus button |
 | **[aiogram/aiogram](https://github.com/aiogram/aiogram)** | [#1790](https://github.com/aiogram/aiogram/pull/1790) | fix: `CommandStart(deep_link=False)` now rejects deep-link arguments |
 | **[s3rius/FastAPI-template](https://github.com/s3rius/FastAPI-template)** | [#246](https://github.com/s3rius/FastAPI-template/pull/246) | fix: migrate template CI to uv + ruff (from poetry + black) |
 | **[NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw)** | [#777](https://github.com/NVIDIA/NemoClaw/pull/777) | fix(onboard): pre-select suggested policy presets in visual display |
